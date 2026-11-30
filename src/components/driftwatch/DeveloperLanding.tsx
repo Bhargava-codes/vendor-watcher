@@ -394,9 +394,6 @@ export function DeveloperLanding({
                     <h3 className="mt-4 text-sm font-medium leading-6 text-ink">{change.section}</h3>
                     <p className="mt-2 font-mono text-[10px] uppercase tracking-wide text-ink-faint">{TYPE_LABEL[change.changeType] ?? change.changeType.replaceAll("_", " ")} · {ROUTE_LABEL[change.routedTo] ?? "Review"}</p>
                     <p className="mt-3 flex-1 text-xs leading-5 text-ink-dim">{change.interpretation}</p>
-                    <a href={change.entryUrl} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-1.5 text-xs font-medium text-brand hover:underline">
-                      Read the vendor source <ExternalLink className="size-3" />
-                    </a>
                   </article>
                 );
               })}
