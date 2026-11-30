@@ -21,9 +21,6 @@ export function MooringLogo({ className }: { className?: string }) {
         </svg>
       </span>
       <span className="text-sm font-semibold tracking-tight text-ink">Mooring</span>
-      <span className="rounded-md border border-line px-1.5 py-0.5 font-mono text-[9px] font-medium text-ink-faint">
-        BETA
-      </span>
     </span>
   );
 }
