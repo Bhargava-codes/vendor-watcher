@@ -86,6 +86,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Ship your agent. Mooring watches your model, tool, and voice vendors, scores stack reliability, and routes important changes before users notice.",
       },
       { name: "author", content: "Mooring" },
+      { name: "google-site-verification", content: "nwMh4HhERd4CRIKg1wPgRSXLElG9OgwwL4jt7zRx_HI" },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Mooring" },
       { name: "twitter:card", content: "summary_large_image" },
