@@ -87,6 +87,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { name: "author", content: "Mooring" },
       { property: "og:type", content: "website" },
+      { property: "og:site_name", content: "Mooring" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:title", content: "Mooring — The reliability agent for your AI stack" },
       { name: "twitter:title", content: "Mooring — The reliability agent for your AI stack" },
@@ -105,6 +106,23 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: "https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap",
       },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            { "@type": "Organization", name: "Mooring", url: "https://mooring.today" },
+            {
+              "@type": "WebSite",
+              name: "Mooring",
+              url: "https://mooring.today",
+              description: "The reliability agent for your AI stack: watches model, tool, and voice vendors and scores stack reliability.",
+            },
+          ],
+        }),
+      },
     ],
   }),
 

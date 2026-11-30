@@ -21,6 +21,10 @@ export const Route = createFileRoute("/mock/deepgram-changelog")({
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Deepgram Changelog — Mock</title>
+  <meta name="description" content="Sample Deepgram changelog used by Mooring to demo how vendor page changes are captured and diffed.">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="Deepgram Changelog — Mock">
+  <meta property="og:description" content="Sample Deepgram changelog used by Mooring to demo how vendor page changes are captured and diffed.">
   <style>
     body { font-family: system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
     h1 { font-size: 1.5rem; }
@@ -35,7 +39,7 @@ export const Route = createFileRoute("/mock/deepgram-changelog")({
   <main id="content">
 ${content
   .split("\n")
-  .map((line) => (line.startsWith("#") ? line : `<p>${line || "&nbsp;"}</p>`))
+  .map((line) => { const m = /^(#{1,3})\s+(.*)$/.exec(line); return m ? `<h${m[1]!.length}>${m[2]}</h${m[1]!.length}>` : `<p>${line || "&nbsp;"}</p>`; })
   .join("\n")}
   </main>
   <nav><a href="/">← Back to Dependency Drift Monitor</a></nav>

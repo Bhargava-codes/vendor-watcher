@@ -101,6 +101,7 @@ export function InboxView({
 
   return (
     <div className="space-y-5">
+      <h2 className="sr-only">Change status overview</h2>
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <Kpi
           label="Needs action now"

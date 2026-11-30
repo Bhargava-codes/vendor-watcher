@@ -34,6 +34,7 @@ export function WatchesView({
 
   return (
     <div className="space-y-5">
+      <h2 className="sr-only">Watched vendor pages</h2>
       <div className="flex items-start justify-between gap-4">
         <p className="max-w-xl text-sm text-ink-dim">
           These are the vendor pages we read on every run. Paste a page, tell us what it does for
