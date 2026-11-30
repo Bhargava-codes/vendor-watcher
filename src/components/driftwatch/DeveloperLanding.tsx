@@ -248,7 +248,7 @@ export function DeveloperLanding({
                 The reliability agent for your AI stack
               </div>
               <h1 className="max-w-3xl text-[42px] font-semibold leading-[1.04] tracking-[-0.045em] text-ink sm:text-[56px] lg:text-[48px] xl:text-[56px]">
-                Ship your agent.
+                Ship your AI Agents.
                 <span className="block text-brand">We’ll watch the dependencies.</span>
               </h1>
               <p className="mt-6 max-w-2xl text-base leading-7 text-ink-dim">
