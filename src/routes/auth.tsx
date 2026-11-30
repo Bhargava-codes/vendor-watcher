@@ -1,5 +1,5 @@
 import { useEffect, useState, type FormEvent } from "react";
-import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { Loader2, Lock, Mail } from "lucide-react";
 import { lovable } from "@/integrations/lovable";
 import { supabase } from "@/integrations/supabase/client";
@@ -170,7 +170,7 @@ function AuthPage() {
             </button>
           </form>
 
-          <p className="mt-5 text-xs text-ink-faint">By continuing, you agree to our <span className="text-brand underline">Terms</span> and <span className="text-brand underline">Privacy Policy</span>.</p>
+          <p className="mt-5 text-xs leading-5 text-ink-faint">By continuing, you agree to our <Link to="/terms" className="text-brand underline">Terms of Service</Link> and acknowledge our <Link to="/privacy" className="text-brand underline">Privacy Policy</Link>.</p>
           <div className="mt-6 border-t border-line pt-6 text-sm text-ink-dim">
             {isSignup ? "Already have an account? " : "New to Mooring? "}
             <button type="button" onClick={() => { setMode(isSignup ? "signin" : "signup"); setError(null); setNotice(null); }} className="font-medium text-brand hover:underline">

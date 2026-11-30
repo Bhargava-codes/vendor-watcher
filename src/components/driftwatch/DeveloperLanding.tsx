@@ -492,10 +492,12 @@ export function DeveloperLanding({
       <footer className="border-t border-line bg-canvas px-4 py-7 sm:px-6 lg:px-8">
         <div className="mx-auto flex max-w-7xl flex-col gap-4 text-[11px] text-ink-faint sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 Mooring. The reliability agent for your AI stack.</p>
-          <div className="flex items-center gap-5 font-medium">
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-3 font-medium">
             <a href="#faq" className="hover:text-ink">FAQ</a>
             <button type="button" onClick={onOpenConsole} className="hover:text-ink">Live demo</button>
             <Link to="/auth" className="hover:text-ink">Sign in</Link>
+            <Link to="/privacy" className="hover:text-ink">Privacy Policy</Link>
+            <Link to="/terms" className="hover:text-ink">Terms of Service</Link>
           </div>
         </div>
       </footer>

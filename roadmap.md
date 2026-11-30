@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Add Privacy Policy and Terms pages, link them from the website and sign-in page, and verify mobile/desktop navigation.
+- [x] Add the user-provided public email address for privacy requests and legal questions.
+
 - [x] Public Mooring website with editable stack builder and sanitized real captures.
 - [x] Google/Microsoft accounts, private profiles, and email/password UI.
 - [x] Restore compact sidebar icons and lighten product typography.
