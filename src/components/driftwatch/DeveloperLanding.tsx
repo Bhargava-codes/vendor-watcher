@@ -252,7 +252,7 @@ export function DeveloperLanding({
                 <span className="block text-brand">We’ll watch the dependencies.</span>
               </h1>
               <p className="mt-6 max-w-2xl text-base leading-7 text-ink-dim">
-                Mooring is the reliability agent for your AI stack. It scores how dependable your models, tools and voice vendors are, and gets every change that could break your agent to the teammate who owns the fix, before your users notice.
+                Mooring is the reliability agent for your AI stack. It scores how dependable your models, tools and voice vendors are, and gets every change that could break your AI Agents to the teammate who owns the fix, before your users notice.
               </p>
               <div className="mt-8">
                 <Link
