@@ -57,7 +57,6 @@ const VENDORS = [
   "Supabase",
   "Deepgram",
   "ElevenLabs",
-  "+ more",
 ];
 
 const FAQS = [
