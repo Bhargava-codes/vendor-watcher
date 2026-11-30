@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Simplify public legal wording without exposing internal methodology, retaining accurate data-sharing and analytics disclosures.
+
 - [x] Add Privacy Policy and Terms pages, link them from the website and sign-in page, and verify mobile/desktop navigation.
 - [x] Add the user-provided public email address for privacy requests and legal questions.
 

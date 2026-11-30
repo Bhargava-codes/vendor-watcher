@@ -5,7 +5,7 @@ export const Route = createFileRoute("/terms")({
   head: () => ({
     meta: [
       { title: "Terms of Service — Mooring" },
-      { name: "description", content: "Terms for using Mooring's AI dependency monitoring, vendor alerts and advisory reliability scores." },
+      { name: "description", content: "Terms for using Mooring's AI dependency intelligence platform and advisory reliability insights." },
       { property: "og:title", content: "Terms of Service — Mooring" },
       { property: "og:description", content: "Account responsibilities, acceptable use and the limits of Mooring's reliability insights." },
       { property: "og:type", content: "website" },
@@ -20,32 +20,32 @@ function TermsPage() {
     <LegalPage title="Terms of Service" introduction="These terms describe your responsibilities when using Mooring and the limits of the reliability information it provides. By creating an account or using the service, you agree to these terms.">
       <section>
         <h2>1. The service</h2>
-        <p>Mooring monitors public vendor documentation and changelogs, matches changes to your configured AI dependencies, and provides advisory classifications, alerts and reliability scores. Available features and vendor coverage may change as the product develops.</p>
-        <p>Mooring is not an uptime guarantee, security audit, compliance certification or substitute for testing your own application. A high score does not establish that an application is safe or compliant. Verify source evidence and assess changes before acting on them.</p>
+        <p>Mooring provides an AI dependency intelligence and reliability analytics platform. It offers advisory insights, notifications and health scores to help developers evaluate external software components and models. Available features and coverage may change as the product develops.</p>
+        <p>Mooring is not an uptime guarantee, security audit, compliance certification or substitute for testing your own application. A high score does not establish that an application is safe or compliant. Independently evaluate and test your dependencies before acting on an insight or deploying changes.</p>
       </section>
       <section>
         <h2>2. Accounts and responsibilities</h2>
         <p>Provide accurate account information, keep your credentials secure and use only accounts you are authorised to access. If you use Mooring for an organisation, you must have authority to accept these terms on its behalf.</p>
-        <p>You are responsible for the stack details, monitoring URLs and teammate contact information you submit. Do not submit confidential customer content or secrets. You must have the necessary rights and permissions to provide another person's information.</p>
+        <p>You are responsible for the workspace configuration, reference URLs and teammate contact information you submit. Do not submit confidential customer content or secrets. You must have the necessary rights and permissions to provide another person's information.</p>
       </section>
       <section>
         <h2>3. Acceptable use</h2>
         <ul>
           <li>Use the service lawfully and respect the rights of other users and vendor content owners.</li>
           <li>Do not attempt to access another user's workspace, bypass access controls or interfere with the service.</li>
-          <li>Do not submit malicious URLs, use monitoring to probe private networks, or overload Mooring or vendor sites.</li>
+          <li>Do not submit malicious content or URLs, probe private networks, or overload the service or third-party systems.</li>
           <li>Do not use the service to distribute malware, spam or unlawful content.</li>
         </ul>
       </section>
       <section>
-        <h2>4. Your data and vendor content</h2>
+        <h2>4. Your data and intellectual property</h2>
         <p>You retain your rights in the information you submit. You permit Mooring and its service providers to store and process that information as needed to provide and maintain the service, as described in our <Link to="/privacy">Privacy Policy</Link>.</p>
-        <p>Vendor documentation, brand marks and third-party materials remain the property of their respective owners. Mooring's references to a vendor do not imply endorsement or affiliation. You may use the service's outputs for your own workflow, subject to applicable third-party rights.</p>
+        <p>Mooring retains its rights in the Platform, including its software, algorithms, analytics models and scoring methodologies. These terms grant you permission to use the service, not ownership of its underlying technology. Third-party content and brand marks remain the property of their respective owners; references to them do not imply endorsement or affiliation. You may use the service's outputs for your own workflow, subject to applicable third-party rights.</p>
       </section>
       <section>
         <h2>5. AI outputs and feature limitations</h2>
-        <p>AI-generated classifications and summaries may be incomplete or incorrect. Vendor pages can change, disappear or omit important information. Mooring may miss or delay changes, and not all vendors have complete historical coverage.</p>
-        <p>Current workspace scoring uses stored vendor history. Scheduled monitoring and delivery integrations should not be assumed available unless explicitly enabled in your account. Recording an assignee or reminder does not guarantee an email, ticket or notification will be delivered.</p>
+        <p>AI-assisted insights and summaries may be incomplete, delayed or incorrect. Reliability metrics are estimates, not predictions or guarantees of future performance. Coverage may vary, and the service may not identify every relevant issue.</p>
+        <p>Only features explicitly available in your account should be relied upon. Recording an assignee or reminder does not itself guarantee delivery of an email, ticket or notification. Third-party services have their own terms and availability limits.</p>
       </section>
       <section>
         <h2>6. Beta access and future pricing</h2>

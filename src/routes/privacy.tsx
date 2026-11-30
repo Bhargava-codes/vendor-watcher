@@ -5,9 +5,9 @@ export const Route = createFileRoute("/privacy")({
   head: () => ({
     meta: [
       { title: "Privacy Policy — Mooring" },
-      { name: "description", content: "How Mooring handles account information, AI stack configuration, visitor analytics and data stored with Lovable Cloud." },
+      { name: "description", content: "How Mooring collects, uses and protects account information, workspace data and visitor analytics." },
       { property: "og:title", content: "Privacy Policy — Mooring" },
-      { property: "og:description", content: "Learn what Mooring collects, why it uses it, and how Lovable Cloud supports the service." },
+      { property: "og:description", content: "Learn what Mooring collects, how information is used and shared, and the choices available to you." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -17,27 +17,27 @@ export const Route = createFileRoute("/privacy")({
 
 function PrivacyPage() {
   return (
-    <LegalPage title="Privacy Policy" introduction="Mooring monitors vendor changes for your AI stack. This policy describes the information we use to provide that service, the providers that process it, and your choices.">
+    <LegalPage title="Privacy Policy" introduction="Mooring provides AI dependency intelligence and reliability insights. This policy explains how we collect, use and share information when you use our service, and the choices available to you.">
       <section>
         <h2>1. Information you provide</h2>
         <ul>
-          <li><strong>Account details:</strong> your email address and, when supplied by your sign-in provider, your display name and avatar. Email/password credentials are handled by Lovable Cloud authentication.</li>
-          <li><strong>Stack configuration:</strong> selected vendors, products, models and tracking preferences, plus monitoring URLs you submit.</li>
-          <li><strong>Routing and activity:</strong> owner or teammate email addresses you enter, assigned alerts, resolution status, reminder dates, scan results and reliability scores. Only provide another person's details when you are entitled to do so.</li>
+          <li><strong>Account details:</strong> your email address and, when supplied by your sign-in provider, your display name and avatar. Our authentication provider processes credentials to create and secure your account.</li>
+          <li><strong>Stack configuration:</strong> the vendors, products, models and preferences you select, and any reference URLs you provide.</li>
+          <li><strong>Routing and activity:</strong> owner or teammate email addresses you enter, assigned notifications, resolution status, reminder dates and reliability results. Only provide another person's details when you are entitled to do so.</li>
         </ul>
-        <p>Mooring does not connect to your running AI application to collect its customer traffic, prompts, model responses or source code. Do not submit secrets, API keys or customer content in stack fields or monitoring URLs.</p>
+        <p>Mooring does not connect to your running AI application to collect its customer traffic, prompts, model responses or source code. Do not submit secrets, API keys or customer content in workspace fields or reference URLs.</p>
       </section>
       <section>
         <h2>2. How we use information</h2>
-        <p>We use account information to authenticate you and associate your saved workspace with your account. We use stack configuration to match stored vendor changes to your dependencies, calculate reliability scores and show relevant alerts. We use operational error reports to diagnose failures and maintain the service.</p>
-        <p>Owner and teammate details currently support assignment inside Mooring. Entering an address does not send an invitation or email. External ticket and chat delivery are not currently connected.</p>
+        <p>We use account information to authenticate you and maintain your workspace. We use your configuration and activity to provide relevant dependency insights, reliability metrics and notifications. We use operational error reports to diagnose problems and maintain the service.</p>
+        <p>Owner and teammate details currently support assignment inside Mooring. Contact details are not used to send invitations or messages unless a corresponding delivery feature is available and you choose to use it.</p>
       </section>
       <section>
-        <h2>3. Hosting, sign-in and AI processing</h2>
-        <p><strong>Lovable Cloud</strong> provides our hosting, account authentication and database storage. It processes account details, saved workspace data and operational information to run Mooring. Saved per-user workspace data is restricted to its account owner through access controls; it is not published in the homepage examples.</p>
-        <p>If you choose Google or Microsoft sign-in, that provider processes your sign-in request and shares the identity information needed to create or access your account. Lovable's authentication service handles the sign-in flow. Those providers' own privacy terms also apply.</p>
-        <p>Vendor page content and extracted changes are sent through <strong>Lovable AI Gateway to OpenAI</strong> for classification. The monitoring classifier also receives a vendor usage manifest, which may include configured vendor, product and model identifiers. It is not intended to receive passwords or teammate email addresses. Personalised workspace matching and reliability scoring use deterministic rules, not a separate AI request for each user.</p>
-        <p>Google Fonts receives requests to supply the site's Geist typefaces, including the network information needed to serve those requests. Following an external vendor documentation link takes you to that provider's site, where its own policy applies.</p>
+        <h2>3. Service providers and sharing</h2>
+        <p>We use service providers for cloud hosting, account authentication, data storage and AI-assisted analysis. They process information needed to operate Mooring. Account and workspace information is shared with our infrastructure provider, Lovable, for these purposes. Access controls restrict private workspace data to its account owner.</p>
+        <p>If you choose Google or Microsoft sign-in, that provider processes your sign-in request and shares the identity information needed to create or access your account. Its own privacy terms also apply.</p>
+        <p>Our AI processing providers, Lovable and OpenAI, receive third-party reference material and relevant vendor, product and model identifiers to support dependency analysis. This processing is not intended to include passwords, teammate email addresses or customer prompts and responses.</p>
+        <p>Google Fonts receives requests to deliver the site's typefaces, including the network information needed to serve those requests. If you follow an external link, the destination site's privacy policy applies.</p>
         <p>Providers may process information outside your country. Their processing locations, retention practices and safeguards are governed by the arrangements and terms applicable to their services. See <a href="https://lovable.dev/privacy" target="_blank" rel="noreferrer">Lovable's privacy policy</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">Google's privacy policy</a>, <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noreferrer">Microsoft's privacy statement</a> and <a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noreferrer">OpenAI's privacy policy</a>.</p>
       </section>
       <section>
@@ -54,7 +54,7 @@ function PrivacyPage() {
       </section>
       <section>
         <h2>6. Retention and your choices</h2>
-        <p>We retain saved account and workspace data while it is needed to provide the service. Mooring's alert and scoring view covers the last 90 days; that viewing window is not a promise that all underlying records are automatically deleted after 90 days. Backups, security records and information required by law may have different retention periods.</p>
+        <p>We retain saved account and workspace data while it is needed to provide the service. Backups, security records and information required by law may have different retention periods.</p>
         <p>Depending on where you live, you may have rights to access, correct, export or delete personal information, or object to or restrict certain processing. You can edit your stack and routing details in Mooring and clear locally saved data through your browser. A self-service account deletion or export feature is not currently available.</p>
         <p>Mooring is intended for developers and is not directed at children under 13. If you believe a child has supplied personal information, contact us using the email below.</p>
       </section>
