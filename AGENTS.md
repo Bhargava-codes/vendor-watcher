@@ -19,3 +19,4 @@
 - Historic vendor changelogs are seeded once into `changes` (watch kind `seed`, `classifier_output.source = "seed_rules"`, insert-only) so scans read stored history; scan and alert window is 90 days.
 - The Reliability trend is replayed from stored alerts (`scoreTimeline` in `src/lib/reliability.ts`) over the 90-day window, not from per-scan `scores` rows, so new workspaces see history immediately.
 - Public legal pages use the shared `LegalPage` shell and dedicated leaf-route metadata so navigation and document presentation stay consistent.
+- Public vendor pages (`/vendors/$vendorId`) derive from the onboarding registry in `src/lib/vendor-pages.ts` and read stored `changes` via a public server fn returning only vendor-published fields, so adding a vendor to onboarding adds its page.

@@ -4,4 +4,37 @@
   <url><loc>https://mooring.today/auth</loc></url>
   <url><loc>https://mooring.today/privacy</loc></url>
   <url><loc>https://mooring.today/terms</loc></url>
+  <url><loc>https://mooring.today/vendors</loc></url>
+  <url><loc>https://mooring.today/vendors/openai</loc></url>
+  <url><loc>https://mooring.today/vendors/anthropic</loc></url>
+  <url><loc>https://mooring.today/vendors/google-gemini</loc></url>
+  <url><loc>https://mooring.today/vendors/mistral</loc></url>
+  <url><loc>https://mooring.today/vendors/groq</loc></url>
+  <url><loc>https://mooring.today/vendors/aws-bedrock</loc></url>
+  <url><loc>https://mooring.today/vendors/azure-openai</loc></url>
+  <url><loc>https://mooring.today/vendors/cohere</loc></url>
+  <url><loc>https://mooring.today/vendors/voyage</loc></url>
+  <url><loc>https://mooring.today/vendors/sarvam-ai</loc></url>
+  <url><loc>https://mooring.today/vendors/krutrim</loc></url>
+  <url><loc>https://mooring.today/vendors/deepseek</loc></url>
+  <url><loc>https://mooring.today/vendors/xai</loc></url>
+  <url><loc>https://mooring.today/vendors/together-ai</loc></url>
+  <url><loc>https://mooring.today/vendors/fireworks-ai</loc></url>
+  <url><loc>https://mooring.today/vendors/pinecone</loc></url>
+  <url><loc>https://mooring.today/vendors/supabase</loc></url>
+  <url><loc>https://mooring.today/vendors/langchain-langgraph</loc></url>
+  <url><loc>https://mooring.today/vendors/weaviate</loc></url>
+  <url><loc>https://mooring.today/vendors/qdrant</loc></url>
+  <url><loc>https://mooring.today/vendors/crewai</loc></url>
+  <url><loc>https://mooring.today/vendors/llamaindex</loc></url>
+  <url><loc>https://mooring.today/vendors/e2b</loc></url>
+  <url><loc>https://mooring.today/vendors/tavily</loc></url>
+  <url><loc>https://mooring.today/vendors/elevenlabs</loc></url>
+  <url><loc>https://mooring.today/vendors/deepgram</loc></url>
+  <url><loc>https://mooring.today/vendors/vapi</loc></url>
+  <url><loc>https://mooring.today/vendors/retell</loc></url>
+  <url><loc>https://mooring.today/vendors/livekit</loc></url>
+  <url><loc>https://mooring.today/vendors/cartesia</loc></url>
+  <url><loc>https://mooring.today/vendors/assemblyai</loc></url>
+  <url><loc>https://mooring.today/vendors/twilio</loc></url>
 </urlset>

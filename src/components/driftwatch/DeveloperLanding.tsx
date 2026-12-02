@@ -496,6 +496,7 @@ export function DeveloperLanding({
             <a href="#faq" className="hover:text-ink">FAQ</a>
             <button type="button" onClick={onOpenConsole} className="hover:text-ink">Live demo</button>
             <Link to="/auth" className="hover:text-ink">Sign in</Link>
+            <Link to="/vendors" className="hover:text-ink">Vendor changes</Link>
             <Link to="/privacy" className="hover:text-ink">Privacy Policy</Link>
             <Link to="/terms" className="hover:text-ink">Terms of Service</Link>
           </div>
