@@ -13,6 +13,9 @@ export interface PublicVendorChange {
   severity: string;
   product: string | null;
   sourceUrl: string | null;
+  impact: string;
+  deadline: string | null;
+  daysToImpact: number | null;
 }
 
 export interface PublicVendorChanges {
@@ -57,6 +60,9 @@ export const getVendorChanges = createServerFn({ method: "GET" })
             severity: severityFor(item),
             product: vendor.products.length ? matchProduct(text, vendor.products) : null,
             sourceUrl: item.entry_url ?? row.entry_url ?? null,
+            impact: item.interpretation ?? "",
+            deadline: item.deadline_date ?? null,
+            daysToImpact: item.days_to_impact ?? null,
           });
         });
       }
